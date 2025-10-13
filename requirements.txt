@@ -1,0 +1,10 @@
+# Chem3DLLM Requirements
+# Python 3.7+
+
+# Core dependencies
+rdkit>=2022.09.1
+tqdm>=4.64.0
+
+# Optional dependencies for advanced features
+numpy>=1.21.0
+
