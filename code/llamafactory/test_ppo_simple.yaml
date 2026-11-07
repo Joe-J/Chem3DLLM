@@ -1,0 +1,29 @@
+### model
+# model_name_or_path: /path/to/checkpoint-2000
+model_name_or_path: /path/to/checkpoint-9000
+
+### method
+stage: ppo
+do_train: true
+finetuning_type: lora
+
+### dataset
+dataset: smiles_molecule  # 使用内置数据集测试
+
+### output
+output_dir: outputs/test_ppo
+logging_steps: 1
+save_steps: 100
+overwrite_output_dir: true
+report_to: tensorboard
+
+### PPO相关配置
+reward_model_type: api
+reward_model: http://localhost:5000/batch_reward
+ppo_epochs: 1
+max_steps: 500  # 减少步数用于测试
+
+### 训练参数
+learning_rate: 1.0e-6
+per_device_train_batch_size: 16  # 减少batch size
+gradient_accumulation_steps: 8

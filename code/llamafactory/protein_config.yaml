@@ -1,0 +1,73 @@
+# LLaMA Factory训练配置文件
+# 使用命令: llamafactory-cli train protein_config.yaml
+
+### model
+# model_name_or_path: /path/to/060db6499f32faf8b98477b0a26969ef7d8b9987
+# model_name_or_path: /path/to/checkpoint-7000 
+
+# model_name_or_path: /path/to/453ed1575b739b5b03ce3758b23befdb0967f40e
+# model_name_or_path: /path/to/checkpoint-500
+model_name_or_path: /path/to/checkpoint-1500
+adapter_name_or_path: null
+deepspeed: examples/deepspeed/ds_z2_config.json
+# deepspeed: examples/deepspeed/ds_z2_config.json
+
+### method
+stage: sft
+do_train: true
+finetuning_type: full  # 可选: lora, full
+# lora_target: all
+# lora_target: protein_projector,model.layers.0,model.layers.1,model.layers.2,model.layers.3  # 对所有线性层应用LoRA
+ddp_find_unused_parameters: false
+gradient_checkpointing: true
+
+
+### dataset
+dataset: protein_molecule  # 需要在dataset_list.py中定义
+template: qwen  # 使用Qwen模板
+cutoff_len: 2048  # 最大序列长度
+max_samples: null  # 使用所有样本
+overwrite_cache: true
+preprocessing_num_workers: 2
+# dataset_dir: /path/to/protein_embedding_new
+# embedding_dir: /path/to/two_digit_smiles_reorder_cutoff_15_ligand_only_frag
+# dataset_dir: /path/to/two_digit_smiles_reorder_cutoff_15_ligand_only_frag
+
+### output
+# output_dir: ./saves/protein_molecule_qwen_7B_newtext
+# output_dir: /path/to/QM9_RL_SBDD_500_Qwen_7B
+output_dir: /path/to/QM9_SFT_500_SBDD_Qwen_7B
+logging_steps: 10
+save_steps: 200
+plot_loss: true
+overwrite_output_dir: true
+
+### train
+# per_device_train_batch_size: 1  # 根据显存调整
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 3.0
+lr_scheduler_type: cosine
+warmup_steps: 100
+bf16: true  # 使用bf16精度
+ddp_timeout: 180000000
+
+# 添加内存优化选项
+dataloader_pin_memory: false
+remove_unused_columns: true
+
+### eval
+val_size: 0.1
+# per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 200
+save_strategy: steps
+
+
+
+# ### lora
+# lora_alpha: 16
+# lora_dropout: 0.1
+# lora_rank: 64
+

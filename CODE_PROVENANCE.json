@@ -1,0 +1,1501 @@
+{
+  "release": "2026-11-07",
+  "scope": "Source code and configuration templates only; no manuscript, reviewer material, raw data, weights, or local environment files.",
+  "source_snapshot": "Prepared author code package, 2026-10-27",
+  "configuration_note": "Private machine paths replaced by /path/to placeholders; scientific and optimizer settings preserved. Snapshot defaults are not inferred historical checkpoint settings.",
+  "external_dependencies": "Open Babel must be installed separately; its incomplete vendored snapshot is not redistributed.",
+  "files": [
+    {
+      "path": "code/llamafactory/data/dataset_info.json",
+      "source_group": "original_llamafactory",
+      "source_sha256": "175d8fec58ad99d474b75aadbdaa3db4a16ba7731a13fa2582c3be2831bdafe3",
+      "published_sha256": "175d8fec58ad99d474b75aadbdaa3db4a16ba7731a13fa2582c3be2831bdafe3",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/examples/deepspeed/ds_z0_config.json",
+      "source_group": "original_llamafactory",
+      "source_sha256": "23b32657357a5f71ce39a0ebd02833857000e69049dd0b3c74ac16a9567e2d89",
+      "published_sha256": "23b32657357a5f71ce39a0ebd02833857000e69049dd0b3c74ac16a9567e2d89",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/examples/deepspeed/ds_z2_config.json",
+      "source_group": "original_llamafactory",
+      "source_sha256": "dd629b5aff122d378486a6a29496c41489528782857d7c0520a97301f575f1f1",
+      "published_sha256": "dd629b5aff122d378486a6a29496c41489528782857d7c0520a97301f575f1f1",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/examples/deepspeed/ds_z2_offload_config.json",
+      "source_group": "original_llamafactory",
+      "source_sha256": "85a841627c56f9d31772d0bfed85775448eda16df12942f57bcce12804499b27",
+      "published_sha256": "85a841627c56f9d31772d0bfed85775448eda16df12942f57bcce12804499b27",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/examples/deepspeed/ds_z3_config.json",
+      "source_group": "original_llamafactory",
+      "source_sha256": "6e2753c870561658babe45922114f14ad899d5e4cfb6deb38fe47935ee60dc6f",
+      "published_sha256": "6e2753c870561658babe45922114f14ad899d5e4cfb6deb38fe47935ee60dc6f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/examples/deepspeed/ds_z3_offload_config.json",
+      "source_group": "original_llamafactory",
+      "source_sha256": "9faa0da796c69e0e932ca57056c1793491cca8544de09c05e08dbddf63f34fca",
+      "published_sha256": "9faa0da796c69e0e932ca57056c1793491cca8544de09c05e08dbddf63f34fca",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/generate_3d_text.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "b4a386365fb046457693173aec2071401b4a3ecbad90e5462cb3003f5397f640",
+      "published_sha256": "331b3e04f9b66f1acaaea95228808ffc1a6952284dc6cbcf68ee4bf0693ecb8d",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/generate_3d_text_batch.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "57be35021090cd026bf8b9b5c0b6b8dd9df6efb0dc56d47e9d5c70f0275f44e8",
+      "published_sha256": "08d733830eb1412b6df1c961f0aa6b02fe05370f53e6309d5bcbe0630d304e6d",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/generate_text_from_sdf.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "a8102de4a0983b0a51d84049544cec4601c393c808c72087bc33c4aa7a91ef8c",
+      "published_sha256": "a8102de4a0983b0a51d84049544cec4601c393c808c72087bc33c4aa7a91ef8c",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/LICENSE",
+      "source_group": "original_llamafactory",
+      "source_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "published_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/protein_config.yaml",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e37f08d736602ad442c56752fedae96bee5625a865aa076592f83c2d3e028178",
+      "published_sha256": "b3d6bd50cf8e5e30e9d840aac6246474d8b8618b35fad58ba17dfbd1c4a37b68",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/pyproject.toml",
+      "source_group": "original_llamafactory",
+      "source_sha256": "01fb9ab8240343c0ff48f941835f7edbccaceb23940d3e88177199973c969c51",
+      "published_sha256": "01fb9ab8240343c0ff48f941835f7edbccaceb23940d3e88177199973c969c51",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/README.md",
+      "source_group": "original_llamafactory",
+      "source_sha256": "16511e03fc107ab7775d852bd39053f51fd26787690ed478114cd94f79bbf557",
+      "published_sha256": "16511e03fc107ab7775d852bd39053f51fd26787690ed478114cd94f79bbf557",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/requirements.txt",
+      "source_group": "original_llamafactory",
+      "source_sha256": "f68fb126312e0d87fb9bd197e4f1ce6ff9a1813706d33c16971718460474878d",
+      "published_sha256": "f68fb126312e0d87fb9bd197e4f1ce6ff9a1813706d33c16971718460474878d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/reward_server.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "46ccfa2d634bb1b0a2a49b9389856cf9c999f209a727785c8c7a83c6246a46d5",
+      "published_sha256": "46ccfa2d634bb1b0a2a49b9389856cf9c999f209a727785c8c7a83c6246a46d5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/setup.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "2a0ab6342cdb34b15b5e8682cc09e421b5e21df6de29a96b84b225cb9dcf056f",
+      "published_sha256": "2a0ab6342cdb34b15b5e8682cc09e421b5e21df6de29a96b84b225cb9dcf056f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/smiles_config.yaml",
+      "source_group": "original_llamafactory",
+      "source_sha256": "03a8ed30b49f6b0f038bff745b74e9ad81b310e8d4999435193fc3f68057fa38",
+      "published_sha256": "20edcb6e413000748303eb8c977f2ead7a7cf8ecdd3d2c4ed1ddc42c93c76b4e",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/smiles_config_PPO.yaml",
+      "source_group": "original_llamafactory",
+      "source_sha256": "bcbc20f19576a619ecde7e0ad06ece9836f74c8e59d5824e53b41785cb2d8c5c",
+      "published_sha256": "8974a713df4e08a6feef61afba702dbacfc5e52f506718492b91d39d9869bfb0",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/src/api.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "0b71f05f83c8f33a5ee63be1587df5829196ce312929e838a927b75640197a3a",
+      "published_sha256": "0b71f05f83c8f33a5ee63be1587df5829196ce312929e838a927b75640197a3a",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "ac3cedbab920eb4ff39a0aa78ebc614a55d7afac85278396ebbc124f857b3ea6",
+      "published_sha256": "ac3cedbab920eb4ff39a0aa78ebc614a55d7afac85278396ebbc124f857b3ea6",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/api/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/api/app.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "2a6b905d67ffdc4f62343deb6971ef01f89652e9392d0e1da76994abbea3aba0",
+      "published_sha256": "2a6b905d67ffdc4f62343deb6971ef01f89652e9392d0e1da76994abbea3aba0",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/api/chat.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "cbb00ae5c408fc084d29d46ab867be1975284fc01410dce60313388b9ca4ded8",
+      "published_sha256": "cbb00ae5c408fc084d29d46ab867be1975284fc01410dce60313388b9ca4ded8",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/api/common.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "48a2b92a04ef55498e3666c316a156bb51cba2961fc1d2477442ea5f406f6153",
+      "published_sha256": "48a2b92a04ef55498e3666c316a156bb51cba2961fc1d2477442ea5f406f6153",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/api/protocol.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e8bcdd6ec45fb4a5aaec34a8becf9b954291ab4725905e60d50ac4f1ed787b4d",
+      "published_sha256": "e8bcdd6ec45fb4a5aaec34a8becf9b954291ab4725905e60d50ac4f1ed787b4d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/chat/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "15f9960ed2e888daa1d3104a736d138927b3a86f4faf01446d2046da386eed9d",
+      "published_sha256": "15f9960ed2e888daa1d3104a736d138927b3a86f4faf01446d2046da386eed9d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/chat/base_engine.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "21f8f22fe96ee40d480591d419e54fb07b4743e2905d683d297571b668eba55f",
+      "published_sha256": "21f8f22fe96ee40d480591d419e54fb07b4743e2905d683d297571b668eba55f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/chat/chat_model.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "be9a4e986064700a0898f01b0fac4042d09763b893971e6f66333cd686dba2c2",
+      "published_sha256": "be9a4e986064700a0898f01b0fac4042d09763b893971e6f66333cd686dba2c2",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/chat/hf_engine.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e7cd2ede522cd357ea86115a2aab6aadb768ff2f336710fb5871a1b2f3bb3514",
+      "published_sha256": "e7cd2ede522cd357ea86115a2aab6aadb768ff2f336710fb5871a1b2f3bb3514",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/chat/sglang_engine.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "5415a34ceeb8173763083b638b6bf37e33754e6643393baed1c1c719f2440766",
+      "published_sha256": "5415a34ceeb8173763083b638b6bf37e33754e6643393baed1c1c719f2440766",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/chat/vllm_engine.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "172f4abf56392590609bb2ee47fe3829cb693e7f4f07e4ec37b73457a2baa029",
+      "published_sha256": "172f4abf56392590609bb2ee47fe3829cb693e7f4f07e4ec37b73457a2baa029",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/cli.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "ad640bb3c6006c00fc2495196817f404ffa6d2331389c788e1369096e0cdd318",
+      "published_sha256": "ad640bb3c6006c00fc2495196817f404ffa6d2331389c788e1369096e0cdd318",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e00ca55d2a9a73063c69a334d1595480b1802ace8a1589f5e59fa40493021c3a",
+      "published_sha256": "e00ca55d2a9a73063c69a334d1595480b1802ace8a1589f5e59fa40493021c3a",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/collator.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "3cd7862e68c39e75ac70805ace2f9f45f7da76c521ed023116f10e0984b6ec8d",
+      "published_sha256": "3cd7862e68c39e75ac70805ace2f9f45f7da76c521ed023116f10e0984b6ec8d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/converter.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "d32c72fd3671e4c8f97a58d6d71e7584454ea8b6625f83e131d647a0e7bc4cdd",
+      "published_sha256": "d32c72fd3671e4c8f97a58d6d71e7584454ea8b6625f83e131d647a0e7bc4cdd",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/data_utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "0a3ea47c5804c0ed304757dc35626efc927a992788beb5a0cdac5672cf1d60d2",
+      "published_sha256": "0a3ea47c5804c0ed304757dc35626efc927a992788beb5a0cdac5672cf1d60d2",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/formatter.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "513f3d2f256fa4819702ee7c62f00fd718df4fcd27fa4987d7dca4b699ee3226",
+      "published_sha256": "513f3d2f256fa4819702ee7c62f00fd718df4fcd27fa4987d7dca4b699ee3226",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/loader.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "a1abdd6182ab6d4735dfe4ca1abe30be5665cbca4f6c899a5b4f88d070a40172",
+      "published_sha256": "a1abdd6182ab6d4735dfe4ca1abe30be5665cbca4f6c899a5b4f88d070a40172",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/mm_plugin.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "bddec637e608521e84c03745623d69ca5647c13c59ca5532b73816fb7c47d226",
+      "published_sha256": "bddec637e608521e84c03745623d69ca5647c13c59ca5532b73816fb7c47d226",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/parser.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "9f7f34a13235306afd12de3beeddc4ed8906e2b2403936deeaa0a5704e10b0ae",
+      "published_sha256": "9f7f34a13235306afd12de3beeddc4ed8906e2b2403936deeaa0a5704e10b0ae",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/processor/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "37e001ac9f5bc6495a2a354df683523d872ce43caba6d92cb673e7948fbc86a9",
+      "published_sha256": "37e001ac9f5bc6495a2a354df683523d872ce43caba6d92cb673e7948fbc86a9",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/processor/feedback.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "970982a407048382ecd4e3836b3c0273522e8d797fd4f9b89f131b314437d596",
+      "published_sha256": "970982a407048382ecd4e3836b3c0273522e8d797fd4f9b89f131b314437d596",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/processor/pairwise.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "de5e30236c8199c53bc5fb2fbea48590f137f47709167570e99a9c65d5bd3249",
+      "published_sha256": "de5e30236c8199c53bc5fb2fbea48590f137f47709167570e99a9c65d5bd3249",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/processor/pretrain.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e2373327e199e342a46d499a78e74bf2bd6be31560b079c25d79c68ac27abe85",
+      "published_sha256": "e2373327e199e342a46d499a78e74bf2bd6be31560b079c25d79c68ac27abe85",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/processor/processor_utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "5452edcf5e9ea67bfec3369537d478d65d17adc3c925aa95fda7a12453038204",
+      "published_sha256": "5452edcf5e9ea67bfec3369537d478d65d17adc3c925aa95fda7a12453038204",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/processor/supervised.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "2741445b4da5a699246af4ab35dd05b0d6dd970bc77c6e6b33c333d6ad82ae53",
+      "published_sha256": "2741445b4da5a699246af4ab35dd05b0d6dd970bc77c6e6b33c333d6ad82ae53",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/processor/unsupervised.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "6309fcf8f2edc9f8b938baef0f1c1f2ed025cd10710cc3ed62e761c37a48ea39",
+      "published_sha256": "6309fcf8f2edc9f8b938baef0f1c1f2ed025cd10710cc3ed62e761c37a48ea39",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/template.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "a055be0f46f670ae83c800ddfe64d1af922293b7e6525da6b56dd37d58276290",
+      "published_sha256": "a055be0f46f670ae83c800ddfe64d1af922293b7e6525da6b56dd37d58276290",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/data/tool_utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "4fed8d6ed7cb906e655f27322300dbb30b4aba0e8b8dc65fce82c04a351ccdd1",
+      "published_sha256": "4fed8d6ed7cb906e655f27322300dbb30b4aba0e8b8dc65fce82c04a351ccdd1",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/eval/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/eval/evaluator.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "133b27cfd5ee7aafcc9f0c8e69bcbffac9078fd78b50af9b3c7d5ac5580cb6c4",
+      "published_sha256": "133b27cfd5ee7aafcc9f0c8e69bcbffac9078fd78b50af9b3c7d5ac5580cb6c4",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/eval/template.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "07223c49634e8b8c0319b431d70c208f176e0ddda8782d1c758478d3c4e8e33e",
+      "published_sha256": "07223c49634e8b8c0319b431d70c208f176e0ddda8782d1c758478d3c4e8e33e",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/extras/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/extras/constants.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e368cf031c42eb17dcb817aace37f05cfe3e7b5065c4b48da2e4319839be0e1b",
+      "published_sha256": "e368cf031c42eb17dcb817aace37f05cfe3e7b5065c4b48da2e4319839be0e1b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/extras/env.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "f1459335b3ae75954945fd16a91e809602549a92a230c854f946f4b240af845d",
+      "published_sha256": "f1459335b3ae75954945fd16a91e809602549a92a230c854f946f4b240af845d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/extras/logging.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "0e5d6303a8bf4b70bb7556def4b937420d7135e83c42807be963c827f7ca3625",
+      "published_sha256": "0e5d6303a8bf4b70bb7556def4b937420d7135e83c42807be963c827f7ca3625",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/extras/misc.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "48c0e29617ef194a7f9363eab53c6736444b20c7f0e2b4c8314faafd026fef2f",
+      "published_sha256": "48c0e29617ef194a7f9363eab53c6736444b20c7f0e2b4c8314faafd026fef2f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/extras/packages.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "d657c09ce186823eab1a152ac8ba2faf24f3a444676da5da721acc23eb9f93a4",
+      "published_sha256": "d657c09ce186823eab1a152ac8ba2faf24f3a444676da5da721acc23eb9f93a4",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/extras/ploting.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "19a266908828daa94d859b037338aceaffd19aaeee1f081bff1063b67201cd6f",
+      "published_sha256": "19a266908828daa94d859b037338aceaffd19aaeee1f081bff1063b67201cd6f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/hparams/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "5db5c8a01e9e6380b530d126ac536527714aaec3516f22073635f6e95681fdf4",
+      "published_sha256": "5db5c8a01e9e6380b530d126ac536527714aaec3516f22073635f6e95681fdf4",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/hparams/data_args.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "90fbe15fd9d4fe9975bcbad0e4c32ddde303c5417bdd026ec1b945b2b7d42e39",
+      "published_sha256": "90fbe15fd9d4fe9975bcbad0e4c32ddde303c5417bdd026ec1b945b2b7d42e39",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/hparams/evaluation_args.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "4be4a7eca938147c963c8ec94a219e5524090961ba0a0cc72a22bc7df42ff686",
+      "published_sha256": "4be4a7eca938147c963c8ec94a219e5524090961ba0a0cc72a22bc7df42ff686",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/hparams/finetuning_args.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "78ac6cd37ae4973ec4da279d76a207e82d20d29afb6824f43f2e246c4a8a29ee",
+      "published_sha256": "78ac6cd37ae4973ec4da279d76a207e82d20d29afb6824f43f2e246c4a8a29ee",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/hparams/generating_args.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "23b8453d233580a4a10765ae0ac5e0c15652a57b5d0e3612ad0473630a6445b4",
+      "published_sha256": "23b8453d233580a4a10765ae0ac5e0c15652a57b5d0e3612ad0473630a6445b4",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/hparams/model_args.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "52c429d846196e5437a19f8d7372b7aa496feee01a6dfd1a67a4006479aa9e23",
+      "published_sha256": "52c429d846196e5437a19f8d7372b7aa496feee01a6dfd1a67a4006479aa9e23",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/hparams/parser.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "65d5d32269cce8ed7d007c4a7ee88db210cfada8b5209e9ec5632a891975aebc",
+      "published_sha256": "65d5d32269cce8ed7d007c4a7ee88db210cfada8b5209e9ec5632a891975aebc",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/hparams/training_args.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "7185bb13605772a847181effdf87a39120333f0558c69b649448496e710b9285",
+      "published_sha256": "7185bb13605772a847181effdf87a39120333f0558c69b649448496e710b9285",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/launcher.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "f531a10f278e515b068d34f965bfa3b8cb6f6f0a72d24b9a52cb195abfc886c6",
+      "published_sha256": "f531a10f278e515b068d34f965bfa3b8cb6f6f0a72d24b9a52cb195abfc886c6",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "ecc13a66e380265e515c6bffbbd142061aed779905c00c5638233919d96379a4",
+      "published_sha256": "ecc13a66e380265e515c6bffbbd142061aed779905c00c5638233919d96379a4",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/adapter.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "d9dad967a7a18c7501fa273156100eb05efd4319214eae795ec80de1f028bcbb",
+      "published_sha256": "d9dad967a7a18c7501fa273156100eb05efd4319214eae795ec80de1f028bcbb",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/loader.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "84571b7eb5cf1075dee0cff8a55517830ce963525dcc724b0b9cf51fab041efe",
+      "published_sha256": "84571b7eb5cf1075dee0cff8a55517830ce963525dcc724b0b9cf51fab041efe",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/attention.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "b3b43869058d5dd1ec591b07931d6ead199316fa78d1036926d1850f1480cf70",
+      "published_sha256": "b3b43869058d5dd1ec591b07931d6ead199316fa78d1036926d1850f1480cf70",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/checkpointing.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "021ffa50d91d90d0161d8fb36c99a48025e43da3302f6f2fcdad8be6c20c13f7",
+      "published_sha256": "021ffa50d91d90d0161d8fb36c99a48025e43da3302f6f2fcdad8be6c20c13f7",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/embedding.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "1379d66edb38d23d8753dcb36709dc506ee4a5ff294b404df12a170e30816aca",
+      "published_sha256": "1379d66edb38d23d8753dcb36709dc506ee4a5ff294b404df12a170e30816aca",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/kv_cache.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "dd7a21c1e5951d0895a1bb69cf1b96172833ec97d9ace9b8330c50cf6c93cf8f",
+      "published_sha256": "dd7a21c1e5951d0895a1bb69cf1b96172833ec97d9ace9b8330c50cf6c93cf8f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/liger_kernel.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "3552627e6e4561d3f94183089339132538201fc41e1b4156ff5f79fda5730a90",
+      "published_sha256": "3552627e6e4561d3f94183089339132538201fc41e1b4156ff5f79fda5730a90",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/longlora.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "a38ad775c223a4eabcf4f8840d72b854b1f00841ab09bd11478da2c540e1e393",
+      "published_sha256": "a38ad775c223a4eabcf4f8840d72b854b1f00841ab09bd11478da2c540e1e393",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/misc.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "ac03f5286f53ef320242c4088219ac8165cb1d90f4d7262c5687cb07732daf76",
+      "published_sha256": "ac03f5286f53ef320242c4088219ac8165cb1d90f4d7262c5687cb07732daf76",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/mod.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "675e96990dd09995a7540f60f12a3a51cb3b57c7f97cdf9a05902d9c2f5aca36",
+      "published_sha256": "675e96990dd09995a7540f60f12a3a51cb3b57c7f97cdf9a05902d9c2f5aca36",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/moe.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "095641b54c941fc2f5e22bab6c609fba9a5e8085c1df4f568915c16fa8ce53e1",
+      "published_sha256": "095641b54c941fc2f5e22bab6c609fba9a5e8085c1df4f568915c16fa8ce53e1",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/packing.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "05c7ba6fbf58eebe32cf8e0177231bc671561e96ae54a6c7af6aed643cc99210",
+      "published_sha256": "05c7ba6fbf58eebe32cf8e0177231bc671561e96ae54a6c7af6aed643cc99210",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/quantization.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e64f5440f1424e4c4d3195959f49c7221ef8dd8b2fe182b7e6b5e9a24eba36e9",
+      "published_sha256": "e64f5440f1424e4c4d3195959f49c7221ef8dd8b2fe182b7e6b5e9a24eba36e9",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/rope.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "347c9438f5cc8709d84cb37accf3950df62862c14f1883cf43dfda906a421bb5",
+      "published_sha256": "347c9438f5cc8709d84cb37accf3950df62862c14f1883cf43dfda906a421bb5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/unsloth.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "f420c92a1194a751790c3380d82906d832805eff34a0291910dd12a370cea97c",
+      "published_sha256": "f420c92a1194a751790c3380d82906d832805eff34a0291910dd12a370cea97c",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/valuehead.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "12a2f30dbf94b74734587e223fe8695df7181077997d692463b3020acd20668a",
+      "published_sha256": "12a2f30dbf94b74734587e223fe8695df7181077997d692463b3020acd20668a",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/model_utils/visual.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "1b6cec63f0473743b74b97cd9da4e0ff2aa5d1392bb23d77bd687872a0729872",
+      "published_sha256": "1b6cec63f0473743b74b97cd9da4e0ff2aa5d1392bb23d77bd687872a0729872",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/model/patcher.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e7625dfe13a8eee2c4aab49fcb12c7a17d16a8736c6f3869b0b10231cf1419f9",
+      "published_sha256": "e7625dfe13a8eee2c4aab49fcb12c7a17d16a8736c6f3869b0b10231cf1419f9",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "1acfb607ba741db0500ab1e08232a85144211c09d5a3d7e3593b6107a529fc66",
+      "published_sha256": "1acfb607ba741db0500ab1e08232a85144211c09d5a3d7e3593b6107a529fc66",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/analysis/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/analysis/docking.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "c2c335e369a22c6151144125bf92306d536751644e238b6ab76c35270b76d430",
+      "published_sha256": "f8aaec85738b04966f4f69582cba4f331e9405d96bcce77e9b80b1772b9cc1f8",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/analysis/docking_py27.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "109c72dbfe28cc1d95535cead6bb3161144336aa8e3c937c7a97f148aca751b8",
+      "published_sha256": "109c72dbfe28cc1d95535cead6bb3161144336aa8e3c937c7a97f148aca751b8",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/analysis/metrics.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "00bd2f5cc38e0d6c17439a42ecee1f06b28d7f1c6f8dc3a685f712ae697d56c7",
+      "published_sha256": "00bd2f5cc38e0d6c17439a42ecee1f06b28d7f1c6f8dc3a685f712ae697d56c7",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/analysis/molecule_builder.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "066bb6c7693fb7abd9edda2b368a6d2152d799a3c603a99637b7a79db2dfd500",
+      "published_sha256": "066bb6c7693fb7abd9edda2b368a6d2152d799a3c603a99637b7a79db2dfd500",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/analysis/SA_Score/sascorer.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "b8ed9a829ae839e9eded491bc5520b6405f344f8bdf490f5e81426065a8dc4b2",
+      "published_sha256": "577cc4d43a05b3b793babe7cb3c6f4022aaa3865fb6917b971884ee04ffb2164",
+      "local_paths_replaced": false,
+      "release_adaptation": "SA scorer falls back to the installed RDKit fragment-score resource; scoring formula unchanged."
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/analysis/utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "2d8fdc954f025e70717b992a1382d8a020eff9170af8e92c961e74759287793b",
+      "published_sha256": "2d8fdc954f025e70717b992a1382d8a020eff9170af8e92c961e74759287793b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/analysis/visualization.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "27829c33e0df2c207896c1cf339c7290794dd40faa45be982f804ae7c3405244",
+      "published_sha256": "27829c33e0df2c207896c1cf339c7290794dd40faa45be982f804ae7c3405244",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/auto_patch.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "2bd8f2d0544c62af875bf161668935eb1da1bf8028ac9dd2b2e024aca0511541",
+      "published_sha256": "2bd8f2d0544c62af875bf161668935eb1da1bf8028ac9dd2b2e024aca0511541",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/constants.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "973e3ab715ee8e82209c1543cf17682823a9c33629c9e0b0bb23387f5ec0fcc8",
+      "published_sha256": "973e3ab715ee8e82209c1543cf17682823a9c33629c9e0b0bb23387f5ec0fcc8",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/custom_protein_dataset.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "c605d593263f0ef5def49807956758aa0cbec688a797ad0983ebb126f3b9f159",
+      "published_sha256": "4236d83e2273f3fc133d152f13ab0771c51bb2a42db552d8621cef7de0331d83",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/patch_model.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "f7456ea2e3c488c77e6e1a4ce460d071573c9b0c128a86a01dc68d7cdc1b093f",
+      "published_sha256": "f7456ea2e3c488c77e6e1a4ce460d071573c9b0c128a86a01dc68d7cdc1b093f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/protein_collate_fn.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "184090bdecfc075ef0118446a416f0fe170d03d90aae4db274136fe4bd281a0a",
+      "published_sha256": "184090bdecfc075ef0118446a416f0fe170d03d90aae4db274136fe4bd281a0a",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/protein_data_utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "f9012cff7b82e10a2db1c0e4458220d7d5d8eafa61ac6fe20ae5c206b2f94620",
+      "published_sha256": "f9012cff7b82e10a2db1c0e4458220d7d5d8eafa61ac6fe20ae5c206b2f94620",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/protein_support/transformer_utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "dd0a766feda3d44873bc066fada4cb7cfbd28507bbc4cf5977fba1f47a4bacbe",
+      "published_sha256": "dd0a766feda3d44873bc066fada4cb7cfbd28507bbc4cf5977fba1f47a4bacbe",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/third_party/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/third_party/muon/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "d3d8af7d3e2a9eceafc91afc6ad367485c96c636eb8f27c86c6dcdf88bc727ad",
+      "published_sha256": "d3d8af7d3e2a9eceafc91afc6ad367485c96c636eb8f27c86c6dcdf88bc727ad",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/third_party/muon/muon.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "dc30cd84142fe2f80d0d4728648e9270550907bd6f4bfd7b1becffd0215910ea",
+      "published_sha256": "dc30cd84142fe2f80d0d4728648e9270550907bd6f4bfd7b1becffd0215910ea",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/callbacks.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "dd0faed36a85967411d80dc8d56d360302118a1334af5525950cf1c0bf494732",
+      "published_sha256": "dd0faed36a85967411d80dc8d56d360302118a1334af5525950cf1c0bf494732",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/dpo/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "9b2dbca82aee3f7704500647336a7956d6029552020c1c5de7f1e2ec6d9cca9b",
+      "published_sha256": "9b2dbca82aee3f7704500647336a7956d6029552020c1c5de7f1e2ec6d9cca9b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/dpo/trainer.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "91149004b2a72b089d4c701bd22d332161297520ee38cd5a3391c4ac898579e5",
+      "published_sha256": "91149004b2a72b089d4c701bd22d332161297520ee38cd5a3391c4ac898579e5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/dpo/workflow.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "53c431a31f9868fe55249d9a9fb387e1c154b3936fedb3c3ecfa25e41a93210d",
+      "published_sha256": "53c431a31f9868fe55249d9a9fb387e1c154b3936fedb3c3ecfa25e41a93210d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/kto/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "40bade681d34f680959be317376ceadcea6504164debc937455a07900ce3692b",
+      "published_sha256": "40bade681d34f680959be317376ceadcea6504164debc937455a07900ce3692b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/kto/trainer.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "a99bd803fa9c4a979ccda70b10a6b87c66c17cab29fe02f5a849d7d1a11ef545",
+      "published_sha256": "a99bd803fa9c4a979ccda70b10a6b87c66c17cab29fe02f5a849d7d1a11ef545",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/kto/workflow.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "694d66cadb3d0f0e6e7611753e7067b78fdd2f99dccb4388fef783f8eb0d9777",
+      "published_sha256": "694d66cadb3d0f0e6e7611753e7067b78fdd2f99dccb4388fef783f8eb0d9777",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/ppo/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "f418101b642522951b2b24a9076b07afb09f2a16d5877dd4a352ab3603c56f0f",
+      "published_sha256": "f418101b642522951b2b24a9076b07afb09f2a16d5877dd4a352ab3603c56f0f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/ppo/ppo_utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "776bdd79746ccfc86998dfa489b4339892d39d0101b896a1da93279f2dc86c59",
+      "published_sha256": "776bdd79746ccfc86998dfa489b4339892d39d0101b896a1da93279f2dc86c59",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/ppo/trainer.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "58d791e4448db355c7e1b99d7984babf4ccc4cba9fdf2ec15d068304feb427c3",
+      "published_sha256": "58d791e4448db355c7e1b99d7984babf4ccc4cba9fdf2ec15d068304feb427c3",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/ppo/workflow.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "17ec1b91068aafe1e8aeb6ec0156331f0115c9ab7d0e8ce550a42f9a7d4d20d9",
+      "published_sha256": "17ec1b91068aafe1e8aeb6ec0156331f0115c9ab7d0e8ce550a42f9a7d4d20d9",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/pt/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "bcb16c0d3e8aece0a6e5392ce746640ea9a23e3cfc26f89b979ce7d8bf8a37f3",
+      "published_sha256": "bcb16c0d3e8aece0a6e5392ce746640ea9a23e3cfc26f89b979ce7d8bf8a37f3",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/pt/trainer.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "cb34e35c51c0f9c0d7fbe22aa058ea1bd9689c318a34e1e0471b929d4799e477",
+      "published_sha256": "cb34e35c51c0f9c0d7fbe22aa058ea1bd9689c318a34e1e0471b929d4799e477",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/pt/workflow.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "760130406928e26b464ed891ce793bc1b007f2166e47d8e80d76a7d0e07cb158",
+      "published_sha256": "760130406928e26b464ed891ce793bc1b007f2166e47d8e80d76a7d0e07cb158",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/rm/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "926652616e721319140a27d3aad3012a4ff5f1a55a61d77e042f815ae42c8488",
+      "published_sha256": "926652616e721319140a27d3aad3012a4ff5f1a55a61d77e042f815ae42c8488",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/rm/metric.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "8752fd66b44d03e47c935fb4959eb840e7c34e5e676d4bbcb08b61a1385d4ef6",
+      "published_sha256": "8752fd66b44d03e47c935fb4959eb840e7c34e5e676d4bbcb08b61a1385d4ef6",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/rm/trainer.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "d1588cf683590d6187713496459c410ba92608fcd736270e854bccecfcc1e743",
+      "published_sha256": "d1588cf683590d6187713496459c410ba92608fcd736270e854bccecfcc1e743",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/rm/workflow.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "b39b12c5cdfeccd33405853f63b2e40cff5b2fc920a63665148608030072c687",
+      "published_sha256": "b39b12c5cdfeccd33405853f63b2e40cff5b2fc920a63665148608030072c687",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/sft/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "27f7d9876d56309efd2bff46b8c10bbc034f37f8b1d9ddd2f1cd6b4a25cd88e5",
+      "published_sha256": "27f7d9876d56309efd2bff46b8c10bbc034f37f8b1d9ddd2f1cd6b4a25cd88e5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/sft/metric.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "256d34503562ac834aea280d93542a2fd6ea8b017701a4fa59ec48998c5c2057",
+      "published_sha256": "256d34503562ac834aea280d93542a2fd6ea8b017701a4fa59ec48998c5c2057",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/sft/trainer.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "0a651661390566c14d95ab4b98abbca4c9d8fe81d6d6e659a1ff73f5b2346c4a",
+      "published_sha256": "0a651661390566c14d95ab4b98abbca4c9d8fe81d6d6e659a1ff73f5b2346c4a",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/sft/utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "90c2dd2851cba51be8b58a66f42af888f69c7b76bddf13fb71a6e1b02704b2b3",
+      "published_sha256": "90c2dd2851cba51be8b58a66f42af888f69c7b76bddf13fb71a6e1b02704b2b3",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/sft/workflow.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "07e3188a859b29ee867db48975e924a008e198f0b33d477b6733d39772468a49",
+      "published_sha256": "07e3188a859b29ee867db48975e924a008e198f0b33d477b6733d39772468a49",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/test_utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "4b5739d915d9b9b9bf848209138e7e395e98b6432963d3c3c98fc48c85eaec35",
+      "published_sha256": "4b5739d915d9b9b9bf848209138e7e395e98b6432963d3c3c98fc48c85eaec35",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/trainer_utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "c3fa1b1c1bf3e79900aade45a142b6ea29bc8230eabeb11f306d11dca4426c4e",
+      "published_sha256": "c3fa1b1c1bf3e79900aade45a142b6ea29bc8230eabeb11f306d11dca4426c4e",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/train/tuner.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "a0af52517bd2f92301a046cbdd32218723af3a223cbc82aaeb9dec1954bb5e0b",
+      "published_sha256": "a0af52517bd2f92301a046cbdd32218723af3a223cbc82aaeb9dec1954bb5e0b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/chatter.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "97f5e58c8bec914edc2afa5ea80cacdad45cb2e5bff289f9d33c245c15cafe67",
+      "published_sha256": "97f5e58c8bec914edc2afa5ea80cacdad45cb2e5bff289f9d33c245c15cafe67",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/common.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "d935c3286794a0977a8d8e5da05e5588df57a977d8832e8ccd9c55401a3f8757",
+      "published_sha256": "d935c3286794a0977a8d8e5da05e5588df57a977d8832e8ccd9c55401a3f8757",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/components/__init__.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "949df8d87cee339b24e6a401f7ab66888510e95444c7ecd42e01ad54bf672925",
+      "published_sha256": "949df8d87cee339b24e6a401f7ab66888510e95444c7ecd42e01ad54bf672925",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/components/chatbot.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "33f810887de80c94bb0cbd3b40c4589d2cb16812a11f542c5541771e6c9abe20",
+      "published_sha256": "33f810887de80c94bb0cbd3b40c4589d2cb16812a11f542c5541771e6c9abe20",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/components/data.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "0981ffa2550840115f12fce36e6a8d94fd05134242f4e6639df4e504895fca87",
+      "published_sha256": "0981ffa2550840115f12fce36e6a8d94fd05134242f4e6639df4e504895fca87",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/components/eval.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "996ec48471731280b0eab446f30619861f42504380ab55536307baea0b101f7b",
+      "published_sha256": "996ec48471731280b0eab446f30619861f42504380ab55536307baea0b101f7b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/components/export.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "fff08c765905e1a39c471e3d3c95e055572fcf9daa9f5ba2baeb806fe36065b3",
+      "published_sha256": "fff08c765905e1a39c471e3d3c95e055572fcf9daa9f5ba2baeb806fe36065b3",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/components/infer.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "1b53c34c6096733c910a7503e8e887ce2587fcb10dcc29d5234ce772f410b652",
+      "published_sha256": "1b53c34c6096733c910a7503e8e887ce2587fcb10dcc29d5234ce772f410b652",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/components/top.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "73b7ecfbd8c2603b3cbab220d8f23b6a301d37aa09acd02d1692cd0d37a5c1cf",
+      "published_sha256": "73b7ecfbd8c2603b3cbab220d8f23b6a301d37aa09acd02d1692cd0d37a5c1cf",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/components/train.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "549a768c1f8697a2c0b4efb2f586ed1f465e0727526d468df93e4ac86f3aa5a5",
+      "published_sha256": "549a768c1f8697a2c0b4efb2f586ed1f465e0727526d468df93e4ac86f3aa5a5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/control.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "5865085432b2c78ee73f793c17fbc946d35896f205dc9970218953d21e5d593b",
+      "published_sha256": "5865085432b2c78ee73f793c17fbc946d35896f205dc9970218953d21e5d593b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/css.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "6291fd0721301dd7d97e3ea45bbd049b790093d2bc183582d441b8ba9beb8af7",
+      "published_sha256": "6291fd0721301dd7d97e3ea45bbd049b790093d2bc183582d441b8ba9beb8af7",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/engine.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "25db1022ee657aa2c50225836721ee1b9ec0eb20f0d3904a0ac40c2b38c394f5",
+      "published_sha256": "25db1022ee657aa2c50225836721ee1b9ec0eb20f0d3904a0ac40c2b38c394f5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/interface.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "0c8791349e9ebf87a8ddf492fa15de3a68da2bafa6f2e680f1e12f7b04a23298",
+      "published_sha256": "0c8791349e9ebf87a8ddf492fa15de3a68da2bafa6f2e680f1e12f7b04a23298",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/locales.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "da7f549805fd5da33a62b5fb1aa52bc4a5cfc14f9343d11873f0bd4ee1354bb8",
+      "published_sha256": "da7f549805fd5da33a62b5fb1aa52bc4a5cfc14f9343d11873f0bd4ee1354bb8",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/manager.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "206b7d13a1074be0f1cd00c1d3752aaadade753fb1d846bd9e9322fbc21e3158",
+      "published_sha256": "206b7d13a1074be0f1cd00c1d3752aaadade753fb1d846bd9e9322fbc21e3158",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/llamafactory/webui/runner.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "dced06ed61bf053acf0deed999751b04e979fc73c70e888f3a22ce2991e107d5",
+      "published_sha256": "dced06ed61bf053acf0deed999751b04e979fc73c70e888f3a22ce2991e107d5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/train.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "364cd96ecf0d69fb701ee98f2a86e60a9ebe2376e9924be990f6e9b67314a219",
+      "published_sha256": "364cd96ecf0d69fb701ee98f2a86e60a9ebe2376e9924be990f6e9b67314a219",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/src/webui.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "bbea39f6ba173357e75e01c8f739f87d784329182e9e1682faecf9578ef619d6",
+      "published_sha256": "bbea39f6ba173357e75e01c8f739f87d784329182e9e1682faecf9578ef619d6",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/llamafactory/test_ppo_simple.yaml",
+      "source_group": "original_llamafactory",
+      "source_sha256": "cdd737d27d483d972b4376929a55e26f74ee29eb42fc45f96b8b4f9ebb0c7fcb",
+      "published_sha256": "fb05b4c6c049ddd97fb9e89395025ee8d2e8b36112b4f53669281fd62dbf83c9",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/train_protein_config.yaml",
+      "source_group": "original_llamafactory",
+      "source_sha256": "3e79866dca6138775a20effdb02f55e5fb8b96cf110afa1d4c4785fd0b7d5bde",
+      "published_sha256": "335fc842870d1c2617222d54f3ac1333c4ab1910c724db5d9ecd506c958673b4",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/llamafactory/utils.py",
+      "source_group": "original_llamafactory",
+      "source_sha256": "1c8a29e597d33af60c048aac3bfbc286179f3db897fe6f3ef958c4ffc98a4ca4",
+      "published_sha256": "1c8a29e597d33af60c048aac3bfbc286179f3db897fe6f3ef958c4ffc98a4ca4",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/after_checkpoint1500.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "c7e050a3a488642a81ab48561d90ff2f531f5a401b4e90286e686294ff509f73",
+      "published_sha256": "c7e050a3a488642a81ab48561d90ff2f531f5a401b4e90286e686294ff509f73",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/archive_experiment.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "cfc4ae1f67b829c1981fe7a108a7c0d18de4f7547b5d95879f3ac516bac3a9f2",
+      "published_sha256": "cfc4ae1f67b829c1981fe7a108a7c0d18de4f7547b5d95879f3ac516bac3a9f2",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/audit_qm9_reference.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "93d86f72817dabcf9c71db3f09d0816e3cf4134f5bf76974ceccf8acfe26c688",
+      "published_sha256": "93d86f72817dabcf9c71db3f09d0816e3cf4134f5bf76974ceccf8acfe26c688",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/benchmark_batch2.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "8665164854e369cb06e6988bae4157b4aa0f61b4e4b61bb0bc7e12d54038e0f6",
+      "published_sha256": "8665164854e369cb06e6988bae4157b4aa0f61b4e4b61bb0bc7e12d54038e0f6",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/benchmark_sdf_checkpoint500.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "04115a8298391bdbf62d311e78b6701893767153346ba2411e87b84ccd2369e4",
+      "published_sha256": "04115a8298391bdbf62d311e78b6701893767153346ba2411e87b84ccd2369e4",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/build_qm9_experiment.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "ae658a2bb30e2ecadd75352fba660e9cb7c76009f914796c7481f504ba2bccc5",
+      "published_sha256": "ae658a2bb30e2ecadd75352fba660e9cb7c76009f914796c7481f504ba2bccc5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/check_gpu.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "67dec56e6fa7724b2173bced861f1e23e87654e701863978c9316a5a230e782f",
+      "published_sha256": "67dec56e6fa7724b2173bced861f1e23e87654e701863978c9316a5a230e782f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/common.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "f1fce28e755dccdf82e0adcae3026659e10556d9441b0fa2f496d70060492a64",
+      "published_sha256": "f1fce28e755dccdf82e0adcae3026659e10556d9441b0fa2f496d70060492a64",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/config.json",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "37e59910dfa1900ccd0906faf930b91d6850fb7528eec4d271cd1f0afddb200e",
+      "published_sha256": "37e59910dfa1900ccd0906faf930b91d6850fb7528eec4d271cd1f0afddb200e",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/config_qm9.json",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "da9bac1722ab0ac0cad353e1f8c833677a0e16bb7dd359baf7e5da458e51a20e",
+      "published_sha256": "2a9b480e3e70aaf98b539eff00d1f8d32dfec0e0307586d7097325dd7cb62f83",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/backbone/config_rcmt500_matched.json",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "a11a10b6be3d82c073060af19eaaca1b96a892d8b04ef7bc9b77677625cc0305",
+      "published_sha256": "1e1ad4d227ef876a572c49db227bd7b1ce3b8a724eed61b010ae194db8e548e9",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/backbone/config_sdf1500.json",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "95bf5be1df6a2b27619f89f8565e57f74fbdde2812370d968799d382647bec38",
+      "published_sha256": "d0f76a53b5003dbaf4bbaf73c6887fb525a46f4b5c0f8b40fde8674f9ae3f097",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/backbone/config_sdf1500_batch4.json",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "ec8df125679e21d52888eacd15cd51ec342aba725554e0bc72a73ff097e87091",
+      "published_sha256": "4ac63ede8a63b218c73d02b97b594294450348a8a4a91f355c3cac08aef6ece9",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/backbone/config_sdf_loss_resume500.json",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "171cd17f3594a679f00508a809b01efe439665290d10d1082acb0597c1e3b0dc",
+      "published_sha256": "e5b11e459bfadcc1a4a5e11c999e8346b96747c646aea638464a6e2043a45df3",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/backbone/enable_sdf_loss_stop.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "9692ebf01f2787f8fae4eb5bc890ad947b1f6c81cd454487cc7840089b837d0d",
+      "published_sha256": "9692ebf01f2787f8fae4eb5bc890ad947b1f6c81cd454487cc7840089b837d0d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/evaluate_local_stability.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "80b61688c6022f76835a6c9f94053167031964b9ef80bfdb45862f87a1cf1861",
+      "published_sha256": "80b61688c6022f76835a6c9f94053167031964b9ef80bfdb45862f87a1cf1861",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/evaluate_qm9.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "1e792d09bc8ad8aa52a9fa9fa33c0535c4fd29ef72600f13dd4c57f5fcbde8fa",
+      "published_sha256": "1e792d09bc8ad8aa52a9fa9fa33c0535c4fd29ef72600f13dd4c57f5fcbde8fa",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/evaluation_selection.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "b17a9d85869379719f2c248072752d1718c90de5a50dfded81610c45e8d5148d",
+      "published_sha256": "b17a9d85869379719f2c248072752d1718c90de5a50dfded81610c45e8d5148d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/export_training_curve.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "df35d4589ffd77a9557a0943f7330282a4b1dc76cc1bec519ca61bf3303e5d13",
+      "published_sha256": "df35d4589ffd77a9557a0943f7330282a4b1dc76cc1bec519ca61bf3303e5d13",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/make_long_smoke.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "7002345af4f128ac4680589e033c7fc03979a702bbb554d51979c7e54fa5caca",
+      "published_sha256": "7002345af4f128ac4680589e033c7fc03979a702bbb554d51979c7e54fa5caca",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/model.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "2bfddd5dbeb5675a10412f874b35a90e59772bf83a493d47589d871f3965c399",
+      "published_sha256": "2bfddd5dbeb5675a10412f874b35a90e59772bf83a493d47589d871f3965c399",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/pause_at_checkpoint.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "69c48c35ab05b9c5cfee047695e8f8949a605c92caad15448342835e89535548",
+      "published_sha256": "69c48c35ab05b9c5cfee047695e8f8949a605c92caad15448342835e89535548",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/predict.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "2c4cb06a815856c37ad551318a09d38ad84b23b8309f797786c3afc260b4f1d3",
+      "published_sha256": "2c4cb06a815856c37ad551318a09d38ad84b23b8309f797786c3afc260b4f1d3",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/prepare.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "d57a3dba80243a2f39e4677fa6e41f87e46612ecbd0d6fff589f0fde4d570bf5",
+      "published_sha256": "d57a3dba80243a2f39e4677fa6e41f87e46612ecbd0d6fff589f0fde4d570bf5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/prepare_qm9.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "329a8b39fdbe2e22bf6122ebc06e4933952ff32d9131686ef3560f8c816e5e60",
+      "published_sha256": "329a8b39fdbe2e22bf6122ebc06e4933952ff32d9131686ef3560f8c816e5e60",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/protein_encoder.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "a0cf0cfe38b1e93fba0ef409ea93df4313404c999f5aa0f40f738c1c6e35205f",
+      "published_sha256": "a0cf0cfe38b1e93fba0ef409ea93df4313404c999f5aa0f40f738c1c6e35205f",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/qm9_serialization.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "6c2174057ae5aba10b503c0c7d0802f93f0658f9b638969d44745f9db4c9e26b",
+      "published_sha256": "6c2174057ae5aba10b503c0c7d0802f93f0658f9b638969d44745f9db4c9e26b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/requirements.txt",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "f71b9e691212b9f41c80c79c65633e87f9add164f60506a3a5c115be9581729b",
+      "published_sha256": "f71b9e691212b9f41c80c79c65633e87f9add164f60506a3a5c115be9581729b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/run.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "dae25ea59a6ac913aa8130897bca67b5be0f40a5fc177f90c121877434ac2f8d",
+      "published_sha256": "dae25ea59a6ac913aa8130897bca67b5be0f40a5fc177f90c121877434ac2f8d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/run_qm9.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "c5637bf644a810e49890effd8b2b6feb5790e9ab28a48959046e7cec7f18d52d",
+      "published_sha256": "c5637bf644a810e49890effd8b2b6feb5790e9ab28a48959046e7cec7f18d52d",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/run_test1000.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "3f4cc83879fa97f58a7e13debebcaad0fedaac4a51cc13f1fc66145422c1fe64",
+      "published_sha256": "3f4cc83879fa97f58a7e13debebcaad0fedaac4a51cc13f1fc66145422c1fe64",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/sdf_batch4_transition.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "f9fb1999fb2a31f7f2909a4166e0cad0a317472af414c62267dc9345596f595a",
+      "published_sha256": "f9fb1999fb2a31f7f2909a4166e0cad0a317472af414c62267dc9345596f595a",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/test_chunked_loss.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "0205f7b449c0026189975495fc896c1c0a6944dc40c705a5844c29cb76432bfe",
+      "published_sha256": "0205f7b449c0026189975495fc896c1c0a6944dc40c705a5844c29cb76432bfe",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/test_evaluation_selection.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "ad4aa1937b8bd7e430f6af068911d0b516350c9ce8022b6be67af5255c17314a",
+      "published_sha256": "ad4aa1937b8bd7e430f6af068911d0b516350c9ce8022b6be67af5255c17314a",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/test_local_stability.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "dbccc88a790ce82bfe173821154a17f1994cb6fb5757c8c36b1cedd1b1040e8b",
+      "published_sha256": "dbccc88a790ce82bfe173821154a17f1994cb6fb5757c8c36b1cedd1b1040e8b",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/test_qm9_data.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "fb67816c5985bd3511044a7ff9a30abeb830dc2831c13b6405565984af03d2e4",
+      "published_sha256": "fb67816c5985bd3511044a7ff9a30abeb830dc2831c13b6405565984af03d2e4",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/test_training_control.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "ee8b798e4767d803e4ed86cc0177ee475e2174fe31d44c09629a8be301960897",
+      "published_sha256": "ee8b798e4767d803e4ed86cc0177ee475e2174fe31d44c09629a8be301960897",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/train.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "437f7a0f7e7322bd65fc7b63fc132e17e617b7ef979e8d004755b8799da8bdec",
+      "published_sha256": "437f7a0f7e7322bd65fc7b63fc132e17e617b7ef979e8d004755b8799da8bdec",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/training_control.py",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "e9981cfbaa17460d53ea6513707979197e008f94f5f0227d31044489bfde256c",
+      "published_sha256": "e9981cfbaa17460d53ea6513707979197e008f94f5f0227d31044489bfde256c",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/backbone/zero3.json",
+      "source_group": "backbone_executed_archive",
+      "source_sha256": "d89b58c746426b93c6b5be20eb15db5bf5eaea4df05ac250c4ba40a649dfe2cf",
+      "published_sha256": "d89b58c746426b93c6b5be20eb15db5bf5eaea4df05ac250c4ba40a649dfe2cf",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/audit_raw_inputs.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "cf2497b2f609421621f11ab01e6625b1aff95606ee9693ec50884df736b65c24",
+      "published_sha256": "cf2497b2f609421621f11ab01e6625b1aff95606ee9693ec50884df736b65c24",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/evaluate_strain.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "23a86592410b87ecc82ce41b653ccffd86eb96e3e33b7bbc4e2434b4c2c82420",
+      "published_sha256": "23a86592410b87ecc82ce41b653ccffd86eb96e3e33b7bbc4e2434b4c2c82420",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/legacy_docking_reference.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "c2c335e369a22c6151144125bf92306d536751644e238b6ab76c35270b76d430",
+      "published_sha256": "f8aaec85738b04966f4f69582cba4f331e9405d96bcce77e9b80b1772b9cc1f8",
+      "local_paths_replaced": true
+    },
+    {
+      "path": "code/evaluation/merge_centered_redocking.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "4e6f852e5af1c056b82ab61b6e5dc2fe40c6a01d6ca7beff9ccc85a9a608b082",
+      "published_sha256": "4e6f852e5af1c056b82ab61b6e5dc2fe40c6a01d6ca7beff9ccc85a9a608b082",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/recover_pose_results.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "454a45d6d97876da33ae48c634ffe81df2585c9e84b4b31cbb59c899550225d6",
+      "published_sha256": "454a45d6d97876da33ae48c634ffe81df2585c9e84b4b31cbb59c899550225d6",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/requirements.lock.txt",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "cf830845775c0ad0b1e3332d21db170d99ba6c8b24efb36c5d32e11a06a86ca9",
+      "published_sha256": "cf830845775c0ad0b1e3332d21db170d99ba6c8b24efb36c5d32e11a06a86ca9",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/requirements.txt",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "ac3e79052e36382d0ee94da5d221cc4406b60159fe66d33c7649420bc14bd3ec",
+      "published_sha256": "ac3e79052e36382d0ee94da5d221cc4406b60159fe66d33c7649420bc14bd3ec",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/retry_redocking.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "e932bbd651c8bd9704420a693bdd14936414e219c309e070e62d74a0c7bc79bf",
+      "published_sha256": "e932bbd651c8bd9704420a693bdd14936414e219c309e070e62d74a0c7bc79bf",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/run_pose_full.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "51c24d43807cb7d7c2a9d1c1c18090d4d927fbde8969fc56161a812a240c4927",
+      "published_sha256": "51c24d43807cb7d7c2a9d1c1c18090d4d927fbde8969fc56161a812a240c4927",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/run_pose_pilot.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "7e021c9663590e6806840a90a27e8d1a998d06e4811410769e9408f6951389fe",
+      "published_sha256": "7e021c9663590e6806840a90a27e8d1a998d06e4811410769e9408f6951389fe",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/score_centered_poses.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "63a16711a2ff4ba4f54ab9e9f6eff80332882a937f3de5ab454cd04ed392685c",
+      "published_sha256": "63a16711a2ff4ba4f54ab9e9f6eff80332882a937f3de5ab454cd04ed392685c",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/summarize_pose_results.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "b00d29edc0a9d1d7b208f8ea84c529bb416c881c1ee1648affeb3abb845680f5",
+      "published_sha256": "b00d29edc0a9d1d7b208f8ea84c529bb416c881c1ee1648affeb3abb845680f5",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/test_pose_pilot.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "266b46b6007840888a3f2f33091324efe2a69cd31fbcf6ed36d2e1b9a063c2b2",
+      "published_sha256": "266b46b6007840888a3f2f33091324efe2a69cd31fbcf6ed36d2e1b9a063c2b2",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/evaluation/test_strain_evaluation.py",
+      "source_group": "pose_evaluation_20261023",
+      "source_sha256": "5437cc1adde20e6e9e702cdf136d5611607c69b50bed8f718345c24f688e7b9c",
+      "published_sha256": "5437cc1adde20e6e9e702cdf136d5611607c69b50bed8f718345c24f688e7b9c",
+      "local_paths_replaced": false
+    },
+    {
+      "path": "code/reward/audit_reward_source.py",
+      "source_group": "reward",
+      "source_sha256": "7573f28dfe8a844546afa42dcb4e42e5a9144af1658f8be106d3252ffa92596a",
+      "published_sha256": "7573f28dfe8a844546afa42dcb4e42e5a9144af1658f8be106d3252ffa92596a",
+      "local_paths_replaced": false
+    }
+  ],
+  "release_additions": {
+    "code/backbone/config_sdf500_matched.json": "Derived from supplied SDF batch-four config; stop_after_steps set to 500, optimizer/scheduler unchanged.",
+    "code/llamafactory/run_qwen7b.sh": "Prepared source launcher with default ppo.log output.",
+    "tests/test_sa_resource.py": "Tests installed RDKit fragment-score fallback.",
+    "tests/test_readme_ethanol.py": "Original JSON identity test extended to actual RCMT decoding and coordinate round trip.",
+    ".github/workflows/validate-readme.yml": "Runs molecular-example and SA-resource tests."
+  }
+}

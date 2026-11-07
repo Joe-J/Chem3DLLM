@@ -47,10 +47,13 @@ htmlcov/
 *.json
 *.txt
 !requirements.txt
+!CODE_PROVENANCE.json
+!code/**/*.json
+!code/**/requirements*.txt
 
 # Temporary files
 temp_*
-test_*
+/test_outputs/
 reconstructed_*
 restored_*
 

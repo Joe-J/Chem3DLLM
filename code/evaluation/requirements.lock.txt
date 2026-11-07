@@ -1,0 +1,6 @@
+gemmi==0.7.5
+meeko==0.8.0
+numpy==2.4.6
+pillow==13.0.0
+rdkit==2026.9.1
+scipy==1.17.1

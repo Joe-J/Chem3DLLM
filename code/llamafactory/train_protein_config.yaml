@@ -1,0 +1,59 @@
+# LLaMA Factory训练配置文件
+# 使用命令: llamafactory-cli train train_protein_config.yaml
+
+### model
+# model_name_or_path: /path/to/060db6499f32faf8b98477b0a26969ef7d8b9987
+# model_name_or_path: /path/to/checkpoint-7000 
+model_name_or_path: /path/to/checkpoint-1000
+adapter_name_or_path: null
+
+### method
+stage: sft
+do_train: true
+finetuning_type: full  # 可选: lora, full
+# lora_target: all
+# lora_target: protein_projector,model.layers.0,model.layers.1,model.layers.2,model.layers.3  # 对所有线性层应用LoRA
+ddp_find_unused_parameters: true
+gradient_checkpointing: false
+
+### dataset
+dataset: protein_molecule  # 需要在dataset_list.py中定义
+template: qwen  # 使用Qwen模板
+cutoff_len: 2048  # 最大序列长度
+max_samples: null  # 使用所有样本
+overwrite_cache: true
+preprocessing_num_workers: 16
+# dataset_dir: /path/to/protein_embedding
+
+### output
+output_dir: ./saves/protein_molecule_qwen_test10
+logging_steps: 10
+save_steps: 500
+plot_loss: true
+overwrite_output_dir: true
+
+### train
+per_device_train_batch_size: 2  # 根据显存调整
+gradient_accumulation_steps: 16
+learning_rate: 1.0e-4
+num_train_epochs: 3.0
+lr_scheduler_type: cosine
+warmup_steps: 100
+bf16: true  # 使用bf16精度
+ddp_timeout: 180000000
+
+### eval
+val_size: 0.1
+per_device_eval_batch_size: 2
+eval_strategy: steps
+eval_steps: 500
+save_strategy: steps
+
+# ### lora
+# lora_alpha: 16
+# lora_dropout: 0.1
+# lora_rank: 64
+
+### 自定义参数（需要在代码中处理）
+# protein_embedding_dim: 512
+# protein_max_length: 560

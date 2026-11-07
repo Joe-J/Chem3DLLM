@@ -1,0 +1,11 @@
+# Install into a NEW Linux environment, not the legacy LLaMA-Factory environment.
+# Select a CUDA-enabled torch build for the server before installing this file.
+# Official Qwen3.5 model card currently recommends Transformers main.
+transformers @ git+https://github.com/huggingface/transformers.git@main
+accelerate>=1.4
+deepspeed>=0.16
+safetensors
+numpy
+rdkit
+lmdb
+# Optional raw PDB encoder dependencies are documented in README.md.
