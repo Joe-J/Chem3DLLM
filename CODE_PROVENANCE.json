@@ -2,7 +2,7 @@
   "release": "2026-11-07",
   "scope": "Source code and configuration templates only; no manuscript, reviewer material, raw data, weights, or local environment files.",
   "source_snapshot": "Prepared author code package, 2026-10-27",
-  "configuration_note": "Private machine paths replaced by /path/to placeholders; scientific and optimizer settings preserved. Snapshot defaults are not inferred historical checkpoint settings.",
+  "configuration_note": "Private machine paths replaced by /path/to placeholders. Current combined stability reward defaults are 0.5/0.5; explicit API weight overrides remain supported. These release defaults do not identify historical checkpoint settings.",
   "external_dependencies": "Open Babel must be installed separately; its incomplete vendored snapshot is not redistributed.",
   "files": [
     {
@@ -107,7 +107,7 @@
       "path": "code/llamafactory/reward_server.py",
       "source_group": "original_llamafactory",
       "source_sha256": "46ccfa2d634bb1b0a2a49b9389856cf9c999f209a727785c8c7a83c6246a46d5",
-      "published_sha256": "46ccfa2d634bb1b0a2a49b9389856cf9c999f209a727785c8c7a83c6246a46d5",
+      "published_sha256": "e3d04f6f39adf27c9f37b389d9b21619977842dfdf74ca817fe38b8bb5bf81c4",
       "local_paths_replaced": false
     },
     {
@@ -1487,7 +1487,7 @@
       "path": "code/reward/audit_reward_source.py",
       "source_group": "reward",
       "source_sha256": "7573f28dfe8a844546afa42dcb4e42e5a9144af1658f8be106d3252ffa92596a",
-      "published_sha256": "7573f28dfe8a844546afa42dcb4e42e5a9144af1658f8be106d3252ffa92596a",
+      "published_sha256": "42453802dc8799175803cc905cdd1c69a1c904166287aba534cf0710aca3f020",
       "local_paths_replaced": false
     }
   ],
@@ -1496,6 +1496,10 @@
     "code/llamafactory/run_qwen7b.sh": "Prepared source launcher with default ppo.log output.",
     "tests/test_sa_resource.py": "Tests installed RDKit fragment-score fallback.",
     "tests/test_readme_ethanol.py": "Original JSON identity test extended to actual RCMT decoding and coordinate round trip.",
-    ".github/workflows/validate-readme.yml": "Runs molecular-example and SA-resource tests."
+    ".github/workflows/validate-readme.yml": "Runs repository unit tests.",
+    "code/llamafactory/reward_server.py": "Combined stability function and single/batch API defaults set to equal 0.5/0.5 weights; explicit weight overrides retained.",
+    "code/reward/audit_reward_source.py": "Replay verifies equal reward defaults and explicit overrides for the scoring function and single/batch API handlers.",
+    "tests/test_reward_defaults.py": "Regression test for the equal-default reward replay and explicit overrides.",
+    "README.md": "Documents methods and code usage with equal default rewards; removes the numerical revision-results section."
   }
 }

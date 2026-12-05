@@ -40,7 +40,7 @@ def main():
         "calculate_stability_metrics", "compact_text_to_mol",
         "calculate_atom_stability_reward", "calculate_molecule_stability_reward",
         "calculate_combined_stability_reward",
-        "extract_molecule_text_from_message", "calculate_batch_rewards",
+        "extract_molecule_text_from_message", "calculate_reward", "calculate_batch_rewards",
     }
     selected = []
     locations = {}
@@ -70,7 +70,7 @@ def main():
     cases = []
     for name, text, atom_score, molecule_score, reward in (
         ("stable_water", stable, 1.0, 1.0, 1.0),
-        ("displaced_water", displaced, 2 / 3, 0.0, 0.4),
+        ("displaced_water", displaced, 2 / 3, 0.0, 1 / 3),
     ):
         actual_atom = namespace["calculate_atom_stability_reward"](text)
         actual_molecule = namespace["calculate_molecule_stability_reward"](text)
@@ -94,13 +94,45 @@ def main():
     if (
         batch["reward_type"] != "combined_stability"
         or batch["count"] != 3
-        or not np.allclose(batch["scores"], [1, 0.4, 0], rtol=0, atol=1e-12)
+        or not np.allclose(batch["scores"], [1, 1 / 3, 0], rtol=0, atol=1e-12)
     ):
         raise ValueError("Default batch API replay failed")
     function = namespace["calculate_combined_stability_reward"]
     defaults = function.__defaults__
-    if defaults != (0.6, 0.4):
+    if defaults != (0.5, 0.5):
         raise ValueError(f"Unexpected server weight defaults: {defaults}")
+    single_payload = {"text": displaced}
+    namespace["request"] = SimpleNamespace(get_json=lambda: single_payload)
+    single = namespace["calculate_reward"]()
+    if not math.isclose(single["reward"], 1 / 3, rel_tol=0, abs_tol=1e-12):
+        raise ValueError("Default single API replay failed")
+    override_cases = []
+    for atom_weight, molecule_weight, expected in (
+        (1.0, 0.0, 2 / 3), (0.0, 1.0, 0.0), (0.6, 0.4, 0.4),
+    ):
+        explicit_reward = namespace["calculate_combined_stability_reward"](
+            displaced, atom_weight, molecule_weight
+        )
+        single_payload = {
+            "text": displaced,
+            "atom_weight": atom_weight, "molecule_weight": molecule_weight,
+        }
+        single_override = namespace["calculate_reward"]()
+        batch_payload = {
+            "messages": [displaced],
+            "atom_weight": atom_weight, "molecule_weight": molecule_weight,
+        }
+        namespace["request"] = SimpleNamespace(get_json=lambda: batch_payload)
+        batch_override = namespace["calculate_batch_rewards"]()
+        for value in (explicit_reward, single_override["reward"], batch_override["scores"][0]):
+            if not math.isclose(value, expected, rel_tol=0, abs_tol=1e-12):
+                raise ValueError("Explicit weight override replay failed")
+        override_cases.append({
+            "atom_weight": atom_weight, "molecule_weight": molecule_weight,
+            "function_reward": explicit_reward, "single_api": single_override,
+            "batch_api": batch_override,
+        })
+        namespace["request"] = SimpleNamespace(get_json=lambda: single_payload)
     client = root / "src" / "llamafactory" / "train" / "ppo" / "ppo_utils.py"
     client_tree = ast.parse(client.read_text(encoding="utf-8-sig"))
     client_function = next(
@@ -163,6 +195,8 @@ def main():
         },
         "function_replays": cases,
         "default_batch_api_replay": batch,
+        "default_single_api_replay": single,
+        "explicit_weight_replays": override_cases,
         "ppo_client_payload_fields": payload_fields,
         "launch_evidence": {"original": str(launcher), "selected_commands": launch_lines},
         "audit_code_sha256": sha256(output / "audit_reward_source.py"),
@@ -172,7 +206,7 @@ def main():
         encoding="utf-8",
     )
     print(json.dumps({
-        "status": result["status"], "default_reward": "0.6 * atom + 0.4 * molecule",
+        "status": result["status"], "default_reward": "0.5 * atom + 0.5 * molecule",
         "default_batch_scores": batch["scores"], "output": str(output),
     }), flush=True)
 

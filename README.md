@@ -1,6 +1,6 @@
 # Chem3DLLM: 3D Multimodal Large Language Models for Chemistry
 
-Chem3DLLM combines compact molecular serialization, protein-conditioned autoregressive generation, and coordinate/valence feedback. The revision code release provides the author workspace source for preprocessing, projection-prefix conditioning, supervised training, PPO, and molecular evaluation.
+Chem3DLLM combines compact molecular serialization, protein-conditioned autoregressive generation, and coordinate/valence feedback. This repository provides code for preprocessing, projection-prefix conditioning, supervised training, PPO, and molecular evaluation.
 
 ## Code inventory
 
@@ -11,7 +11,7 @@ Chem3DLLM combines compact molecular serialization, protein-conditioned autoregr
 | `code/backbone` | Independent newer-backbone serialization experiments, matched-budget configuration, input selection, generation, and evaluation |
 | `code/evaluation` | Saved-pose preparation, scoring/search comparison, timeout handling, and same-identity MMFF94 strain |
 | `code/reward` | Offline replay of the implemented reward and batch API |
-| `tests` | Automated validation of the README molecular example |
+| `tests` | Conversion, resource, and reward-default tests |
 
 `CODE_PROVENANCE.json` identifies source groups and file hashes. Private machine paths are replaced with `/path/to` placeholders. Obtain QM9, CrossDocked, pretrained models, protein-feature caches, and executable dependencies from their providers and configure their paths before training. Model weights and raw datasets are not included in this source release.
 
@@ -88,17 +88,11 @@ python reward_server.py
 llamafactory-cli train smiles_config_PPO.yaml
 ```
 
-The reward server and PPO client run in separate terminals. The implemented default reward is `0.6 * atom_stability + 0.4 * molecular_stability`; MMFF94 energy and strain are separate diagnostics. Configuration snapshots document their own defaults and should be set explicitly for the intended run.
+The reward server and PPO client run in separate terminals. The default reward is `0.5 * atom_stability + 0.5 * molecular_stability`. Atom stability is the fraction of atoms passing the coordinate-derived valence rules; molecular stability indicates whether all atoms pass. The single and batch reward APIs accept `atom_weight` and `molecule_weight` to override these defaults.
 
 For the independent Qwen3.5 serialization control, install `code/backbone/requirements.txt` in a new CUDA environment. Configure the data/model paths and prepare the shared QM9 inputs before training. Use `config_rcmt500_matched.json` for RCMT and `config_sdf500_matched.json` for SDF. The latter sets the supplied SDF batch-four configuration's stop budget to 500, preserving its optimizer and scheduling settings. Evaluate the explicit step-500 weights for both formats using `run_test1000.py` and its fixed input-selection protocol. This runner uses the checkpoint directories listed in its `CHECKPOINTS` mapping and expects a `logs` directory; configure these before launching. Other training/evaluation scripts expose their arguments through `--help`.
 
-The main SBDD comparison uses AutoDock Vina Dock following MolCRAFT's configuration. The saved-pose diagnostic scripts retain their separately documented fixed-box protocol; these endpoints should be labeled separately. Same-identity strain is saved-coordinate MMFF94 energy minus the energy of a converged local relaxed reference with unchanged stereochemical identity.
-
-## Revision results
-
-The 400-round SBDD model has Dock mean/median **-8.22/-8.10 kcal/mol**, normalized SA **0.74**, diversity **0.77**, and QED **0.46**. Its strain median [Q25, Q75] is **21.73 [9.40, 47.96] kcal/mol**.
-
-On 100 paired SBDD records, actual Qwen2 tokenization gives a **58.37%** reduction from SDF to RCMT. At 500 matched Qwen3.5-4B training updates, RCMT improves chemical validity from **35.0% to 67.8%** over the same 1,000 test inputs. These are task-specific results, not an overall performance ranking.
+SBDD evaluation uses AutoDock Vina Dock following MolCRAFT's configuration. The saved-pose diagnostic scripts provide a separate fixed-box protocol. Same-identity strain is saved-coordinate MMFF94 energy minus the energy of a converged local relaxed reference with unchanged stereochemical identity.
 
 ## Licenses
 

@@ -438,7 +438,7 @@ def calculate_molecule_stability_reward(text):
         print(f"Error calculating molecule stability for text: {str(e)}")
         return 0.0
 
-def calculate_combined_stability_reward(text, atom_weight=0.6, molecule_weight=0.4):
+def calculate_combined_stability_reward(text, atom_weight=0.5, molecule_weight=0.5):
     """
     计算组合稳定性奖励
     
@@ -544,8 +544,8 @@ def calculate_reward():
         elif reward_type == 'molecule_stability':
             reward = calculate_molecule_stability_reward(molecule_text)
         elif reward_type == 'combined_stability':
-            atom_weight = data.get('atom_weight', 0.6)
-            molecule_weight = data.get('molecule_weight', 0.4)
+            atom_weight = data.get('atom_weight', 0.5)
+            molecule_weight = data.get('molecule_weight', 0.5)
             reward = calculate_combined_stability_reward(molecule_text, atom_weight, molecule_weight)
         elif reward_type == 'qed':
             # 保留原有的QED计算作为备选
@@ -598,8 +598,8 @@ def calculate_batch_rewards():
                 elif reward_type == 'molecule_stability':
                     reward = calculate_molecule_stability_reward(molecule_text)
                 elif reward_type == 'combined_stability':
-                    atom_weight = data.get('atom_weight', 0.6)
-                    molecule_weight = data.get('molecule_weight', 0.4)
+                    atom_weight = data.get('atom_weight', 0.5)
+                    molecule_weight = data.get('molecule_weight', 0.5)
                     reward = calculate_combined_stability_reward(molecule_text, atom_weight, molecule_weight)
                     print("reward:",reward)
                 elif reward_type == 'qed':
